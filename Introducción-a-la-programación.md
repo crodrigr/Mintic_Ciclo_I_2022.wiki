@@ -1,10 +1,9 @@
 ![image](https://user-images.githubusercontent.com/31961588/163434008-b1ec245c-93d5-42e4-9519-00586960a013.png)
 
-### Algoritmos
 
-![image](https://user-images.githubusercontent.com/31961588/163434110-96c8715a-967b-4730-8ed8-1749c89c6ccc.png)
+# Algoritmos
 
-![image](https://user-images.githubusercontent.com/31961588/163434222-2f1a1ac0-90c0-4ddf-8fdb-4a4c5650ea06.png)
+![image](https://user-images.githubusercontent.com/31961588/163435219-71a6a10b-c555-4498-932f-f6c991580f7f.png)
 
-![image](https://user-images.githubusercontent.com/31961588/163434284-cad46130-19fb-40bf-a7cc-a930a4ee4067.png)
+![image](https://user-images.githubusercontent.com/31961588/163435297-1b521f9e-861b-4ccf-bd40-72bf21caad41.png)
 
